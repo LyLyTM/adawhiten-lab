@@ -1,0 +1,6 @@
+[project]
+name = "adawhiten-lab"
+version = "0.1.0"
+description = "Toy simulation of AdaWhiten: adaptive whitened/unwhitened factor selection for low-rank MoE compression via Fisher KL proxy"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
